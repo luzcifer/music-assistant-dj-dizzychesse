@@ -1,0 +1,33 @@
+{
+  "type": "plugin",
+  "domain": "dj_dizzychesse",
+  "stage": "alpha",
+  "name": "DJ Dizzychesse",
+  "description": "Interactive Dual-Deck Party DJ console with scratchable vinyl platters, tempo/brake control, 3-band EQ, DJ filter, soundboard pads, and live streaming to Music Assistant players.",
+  "codeowners": ["@luzcifer"],
+  "provides": ["audio_source"],
+  "requirements": [],
+  "documentation": "https://github.com/luzcifer/music-assistant-dj-dizzychesse#readme",
+  "multi_instance": false,
+  "menu_actions": [
+    {
+      "id": "load_deck_a",
+      "label": "Load on Deck A (DJ Dizzychesse)",
+      "media_types": ["track"],
+      "scope": "library.read",
+      "icon": "mdi-disc"
+    },
+    {
+      "id": "load_deck_b",
+      "label": "Load on Deck B (DJ Dizzychesse)",
+      "media_types": ["track"],
+      "scope": "library.read",
+      "icon": "mdi-disc-player"
+    }
+  ],
+  "page": {
+    "label": "DJ Dizzychesse",
+    "scope": "library.read",
+    "icon": "mdi-disc"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "manifest": {
+    "name": "DJ Dizzychesse",
+    "description": "Interaktives Dual-Deck Party-DJ-Pult mit Vinyl-Scratching, Tempo/Brake-Regler, 3-Band-EQ, DJ-Filter, Party-FX-Pads und Live-Streaming an Music-Assistant-Lautsprecher."
+  },
+  "page": {
+    "label": "DJ Dizzychesse"
+  },
+  "menu_actions": {
+    "load_deck_a": {
+      "label": "Auf Deck A laden (DJ Dizzychesse)"
+    },
+    "load_deck_b": {
+      "label": "Auf Deck B laden (DJ Dizzychesse)"
+    }
+  },
+  "config_actions": {
+    "loaded_deck_a": "{0} wurde auf DJ Dizzychesse Deck A geladen.",
+    "loaded_deck_b": "{0} wurde auf DJ Dizzychesse Deck B geladen."
+  }
+}
